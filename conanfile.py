@@ -30,6 +30,7 @@ class TgBotCppConan(ConanFile):
     exports_sources = (
         "CMakeLists.txt",
         "LICENSE",
+        "Version.cmake",
         "cmake/*",
         "include/*",
         "src/*",

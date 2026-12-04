@@ -4,6 +4,7 @@ CMakeSettings.json
 CMakeUserPresets.json
 compile_commands.json
 *.cmake
+!/Version.cmake
 install_manifest.txt
 *.cbp
 *.a

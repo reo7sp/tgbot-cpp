@@ -21,7 +21,7 @@ WORKDIR /usr/src/tgbot-cpp
 COPY include include
 COPY src src
 COPY cmake cmake
-COPY CMakeLists.txt Makefile ./
+COPY CMakeLists.txt Makefile Version.cmake ./
 
 RUN make install-with-system INSTALL_PREFIX=/usr DESTDIR=/tmp/tgbot-cpp-install
 
