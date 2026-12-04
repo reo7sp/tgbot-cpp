@@ -43,7 +43,7 @@ COPY api api
 COPY api_codegen api_codegen
 COPY cmake cmake
 COPY .clang-format ./
-COPY CMakeLists.txt ./
+COPY CMakeLists.txt Version.cmake ./
 COPY coverage_summary.py ./
 
 RUN make build-with-test && \

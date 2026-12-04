@@ -1,5 +1,6 @@
 cmake_minimum_required(VERSION 3.16)
-project(TgBot LANGUAGES CXX)
+include("${CMAKE_CURRENT_LIST_DIR}/Version.cmake")
+project(TgBot VERSION ${TGBOT_VERSION} LANGUAGES CXX)
 
 option(ENABLE_TESTS "Build tests" OFF)
 option(ENABLE_SANITIZERS "Instrument the library and tests with address and undefined behavior sanitizers" OFF)
@@ -70,6 +71,10 @@ set_target_properties(TgBot PROPERTIES
 )
 
 if(BUILD_SHARED_LIBS)
+    set_target_properties(TgBot PROPERTIES
+        VERSION ${PROJECT_VERSION}
+        SOVERSION ${TGBOT_SOVERSION}
+    )
     target_compile_definitions(TgBot PUBLIC TGBOT_DLL)
 endif()
 

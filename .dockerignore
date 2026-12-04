@@ -15,6 +15,7 @@
 !tests/
 !tests/**
 !CMakeLists.txt
+!Version.cmake
 !conanfile.py
 !coverage_summary.py
 !Makefile
